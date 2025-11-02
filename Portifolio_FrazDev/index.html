@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StackCraft | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Favicon -->
+  <link rel="icon" href="assets/icon.png" type="image/png" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Stack<span class="accent">Craft</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">
+        <span class="icon sun">☀️</span>
+        <span class="icon moon">🌙</span>
+      </button>
+    </div>
+  </header>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <h1>Hello! I'm <span class="accent highlight">Fraz</span></h1>
+      <p class="muted hero-subtitle"> I am a <span class="accent highlight">Full‑Stack Developer</span> crafting <span
+          class="accent highlight">dynamic web apps</span> and exploring <span class="accent highlight">modern
+          technologies</span> to solve <span class="accent highlight">real-world problems</span>. </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">See My Work</a>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+  <!-- About Section -->
+  <section id="about" class="about section">
+    <div class="container about-container">
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>I am a Computer Science student from Pakistan. I like building small full‑stack apps and learning new tools.
+          Most projects are practical and focused: small features, clean UI. I try to write code that other students can
+          read.</p>
+        <p>I mainly work with JavaScript, Node.js and basic React. I also use MongoDB/MySQL and Git for version control.
+          Outside class I read tutorials, try small open-source fixes, and sometimes help friends with coding
+          assignments.</p>
+      </div>
+      <div class="about-image" aria-hidden="true">
+        <img src="assets/Profile.jpg" alt="Profile image" />
+      </div>
+    </div>
+  </section>
+  <!-- Skills Section -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li> HTML5 <span>Expert</span>
+        </li>
+        <li> CSS3 <span>Advanced</span>
+        </li>
+        <li> JavaScript <span>Intermediate</span>
+        </li>
+        <li> React <span>Basic</span>
+        </li>
+        <li> Node.js <span>Intermediate</span>
+        </li>
+        <li> MongoDB / MySQL <span>Intermediate</span>
+        </li>
+        <li> Git & GitHub <span>Advanced</span>
+        </li>
+        <li> RESTful APIs <span>Intermediate</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <!-- Projects Section -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <h2>Projects</h2>
+      <p class="muted">Small projects I built while learning in university. Links are placeholders.</p>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="card-media">
+            <img src="assets/project1.jpeg" alt="Project1 preview" />
+          </div>
+          <div class="card-body">
+            <h3>Task Manager App</h3>
+            <p class="muted">MERN • Personal</p>
+            <p>Task manager with user auth and CRUD. Good for learning full‑stack basics and session handling.</p>
+            <p><a href="#" class="link">View Code</a></p>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="card-media">
+            <img src="assets/project2.jpg" alt="Project2 preview" />
+          </div>
+          <div class="card-body">
+            <h3>Weather Dashboard</h3>
+            <p class="muted">API • Vanilla JS</p>
+            <p>Shows current weather and forecast using a public API. Demonstrates fetch, error handling and UI states.
+            </p>
+            <p><a href="#" class="link">View Code</a></p>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="card-media">
+            <img src="assets/project3.jpg" alt="Project3 preview" />
+          </div>
+          <div class="card-body">
+            <h3>Portfolio</h3>
+            <p class="muted">HTML • CSS • JS</p>
+            <p>Semantic single page portfolio with responsive layout, smooth scroll and dark mode toggle.</p>
+            <p><a href="#" class="link">View Code</a></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- Contact Section -->
+  <section id="contact" class="contact section ">
+    <div class="container contact-container">
+      <div class="contact-info">
+        <h2>Get in Touch</h2>
+        <p class="muted"> I’m open to freelance work, internships, or just collaborating on small projects. You can
+          reach me via email, or find me on social platforms below. </p>
+        <ul class="contact-details">
+          <li><strong>Email:</strong> <a href="mailto:fraz@example.com" class="link">fraz@example.com</a></li>
+          <li><strong>Phone:</strong> <a href="tel:+923001234567" class="link">+92 300 1234567</a></li>
+          <li><strong>Location:</strong> Pakistan</li>
+        </ul>
+        <div class="social-links">
+          <a href="#" class="link">GitHub</a> • <a href="#" class="link">LinkedIn</a> • <a href="#"
+            class="link">Twitter</a>
+        </div>
+      </div>
+      <form id="contact-form" class="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required placeholder="Your name" />
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required placeholder="you@example.com" />
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Write your message..."></textarea>
+        <button type="submit" class="btn">Send Message (UI Only)</button>
+      </form>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Fraz — Computer Science Student & Full‑Stack Developer</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
